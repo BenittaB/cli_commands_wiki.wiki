@@ -1,7 +1,7 @@
 # Introduction
 sudo (**S**uper **U**ser **DO**) command in Linux is generally used as a prefix for some commands that only superusers are allowed to run. If you prefix any command with “sudo”, it will run that command with elevated privileges or in other words allow a user with proper permissions to execute a command as another user, such as the superuser. This is the equivalent of the “run as administrator” option in Windows. The option of sudo lets us have multiple administrators. 
 
-These users who can use the **sudo **command need to have an entry in the **sudoers **file located at **“/etc/sudoers”**. Remember that to edit or view the sudoers file you have to use the sudo command. To edit the sudoers file it is recommended to use the “visudo” command. 
+These users who can use the **sudo** command need to have an entry in the **sudoers** file located at **“/etc/sudoers”**. Remember that to edit or view the sudoers file you have to use the sudo command. To edit the sudoers file it is recommended to use the “visudo” command. 
 
 By default, sudo requires that users authenticate themselves with a password that is the user’s password, not the root password itself. 
 
@@ -12,7 +12,6 @@ By default, sudo requires that users authenticate themselves with a password tha
 
 
 # Options
-The ping command has many options that can be used to modify its behavior. Some of the commonly used options are −
 
 | Option        | Description   |  Syntax       |
 | ------------- | ------------- | ------------- |
