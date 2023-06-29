@@ -1,7 +1,7 @@
 # Introduction
 In world of networking, the ability to check if a network device is reachable or not is a basic requirement. One of the tools that can help achieve this is the ping command. The ping command is a tool that sends a signal to a specified network device and waits for a response. It is available in almost all operating systems, including Linux. In this article, we will explore Linux ping command in detail, including its syntax, options and examples.
 
-# What is ping command in Linux?
+# Description
 The ping command in Linux is a utility that helps to test connectivity between two devices on a network. The ping command sends a request to a specified device and waits for a response. The response from the device helps us determine whether the device is available or not. The ping command uses ICMP (Internet Control Message Protocol) packets to communicate with the target device.
 
 # Syntax
@@ -13,7 +13,7 @@ The ping command in Linux is a utility that helps to test connectivity between t
 `ping <destination>`
 This command will send ICMP packets to specified destination, and then wait for a response. ping command will continue to send ICMP packets until it receives a response or until it is stopped manually.
 
-# Ping command options
+# Options
 The ping command has many options that can be used to modify its behavior. Some of the commonly used options are −
 
 
